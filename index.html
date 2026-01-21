@@ -1,0 +1,611 @@
+<!doctype html>
+<html lang="pt-PT">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>SEU_NOME_CLÍNICA — Podologia Clínica e Cirúrgica</title>
+  <meta name="description" content="Clínica de podologia com avaliação clínica e funcional, ecografia musculoesquelética e tratamentos para patologia do pé: hallux valgus, onicocriptose, fasceíte plantar, verrugas plantares, dor no antepé e podologia desportiva." />
+  <meta name="robots" content="index,follow" />
+  <link rel="canonical" href="https://www.SEUDOMINIO.pt/" />
+
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="SEU_NOME_CLÍNICA — Podologia Clínica e Cirúrgica" />
+  <meta property="og:description" content="Avaliação, diagnóstico e tratamento especializado do pé. Marcação por telefone/WhatsApp." />
+  <meta property="og:url" content="https://www.SEUDOMINIO.pt/" />
+
+  <style>
+    :root{
+      --bg0:#050812;
+      --bg1:#071022;
+      --card: rgba(255,255,255,.06);
+      --card2: rgba(255,255,255,.04);
+      --line: rgba(255,255,255,.12);
+      --ink: #f2f6ff;
+      --muted:#b9c6e6;
+      --accent:#5cc8ff;
+      --accent2:#8bffcc;
+      --shadow: 0 20px 60px rgba(0,0,0,.35);
+      --r: 18px;
+      --max: 1160px;
+    }
+    *{box-sizing:border-box}
+    html,body{margin:0;padding:0}
+    body{
+      font-family: ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, Arial, "Noto Sans", "Helvetica Neue", sans-serif;
+      background:
+        radial-gradient(900px 420px at 15% 5%, rgba(92,200,255,.20), transparent 60%),
+        radial-gradient(850px 440px at 85% 0%, rgba(139,255,204,.14), transparent 55%),
+        linear-gradient(180deg, var(--bg1), var(--bg0) 60%, #040812);
+      color: var(--ink);
+      line-height: 1.55;
+    }
+    a{color:inherit}
+    .wrap{max-width:var(--max);margin:0 auto;padding: 0 18px 70px}
+    .topbar{
+      position: sticky; top:0; z-index:50;
+      backdrop-filter: blur(10px);
+      background: rgba(5,11,22,.58);
+      border-bottom: 1px solid var(--line);
+    }
+    .nav{
+      max-width:var(--max);
+      margin:0 auto;
+      padding: 14px 18px;
+      display:flex; align-items:center; justify-content:space-between; gap:14px;
+    }
+    .brand{
+      display:flex; align-items:center; gap:12px;
+      text-decoration:none;
+      min-width: 240px;
+    }
+    .logo{
+      width:42px;height:42px;border-radius:14px;
+      background: linear-gradient(135deg, rgba(92,200,255,.95), rgba(139,255,204,.9));
+      box-shadow: 0 16px 40px rgba(92,200,255,.20);
+      flex: 0 0 auto;
+    }
+    .brand strong{display:block;font-size:13px;letter-spacing:.2px}
+    .brand span{display:block;font-size:12px;color:var(--muted)}
+    .menu{
+      display:flex; align-items:center; gap:12px; flex-wrap:wrap;
+      justify-content:flex-end;
+    }
+    .menu a{
+      font-size:13px;
+      color: var(--muted);
+      text-decoration:none;
+      padding:8px 10px;
+      border-radius: 10px;
+      border: 1px solid transparent;
+    }
+    .menu a:hover{
+      color: var(--ink);
+      background: rgba(255,255,255,.06);
+      border-color: var(--line);
+    }
+    .btn{
+      display:inline-flex; align-items:center; justify-content:center;
+      padding:10px 14px;
+      border-radius: 12px;
+      font-weight: 750;
+      font-size: 13px;
+      text-decoration:none;
+      border: 0;
+      color:#041019;
+      background: linear-gradient(135deg, rgba(92,200,255,.95), rgba(139,255,204,.85));
+      box-shadow: 0 16px 40px rgba(92,200,255,.20);
+      white-space: nowrap;
+    }
+    .btn.secondary{
+      background: rgba(255,255,255,.08);
+      color: var(--ink);
+      border: 1px solid var(--line);
+      box-shadow: none;
+      font-weight: 650;
+    }
+    .hamburger{display:none}
+    @media (max-width: 980px){
+      .menu{display:none}
+      .hamburger{display:inline-flex}
+      .drawer{
+        display:none;
+        border-top:1px solid var(--line);
+        background: rgba(5,11,22,.72);
+      }
+      .drawer.open{display:block}
+      .drawer .inner{
+        max-width:var(--max);
+        margin:0 auto;
+        padding: 12px 18px 16px;
+        display:grid; gap:10px;
+      }
+      .drawer a{
+        text-decoration:none;
+        color: var(--muted);
+        padding:10px 12px;
+        border-radius: 12px;
+        border: 1px solid var(--line);
+        background: rgba(255,255,255,.05);
+      }
+      .drawer a.primary{
+        color:#041019;
+        border:0;
+        background: linear-gradient(135deg, rgba(92,200,255,.95), rgba(139,255,204,.85));
+        font-weight: 800;
+      }
+    }
+
+    .hero{
+      padding: 44px 0 18px;
+      display:grid;
+      grid-template-columns: 1.25fr .75fr;
+      gap: 16px;
+      align-items: stretch;
+    }
+    @media (max-width: 980px){
+      .hero{grid-template-columns: 1fr}
+    }
+    .card{
+      background: rgba(15,26,51,.70);
+      border: 1px solid var(--line);
+      border-radius: var(--r);
+      box-shadow: var(--shadow);
+      padding: 22px;
+    }
+    h1{margin:0 0 10px;font-size: 36px;line-height: 1.08;letter-spacing:-.5px}
+    .sub{margin:0 0 16px;color:var(--muted);font-size:15px}
+    .badges{display:flex;flex-wrap:wrap;gap:10px;margin-top: 14px}
+    .badge{
+      display:inline-flex; align-items:center; gap:8px;
+      padding:8px 10px;
+      border-radius: 999px;
+      background: rgba(255,255,255,.06);
+      border: 1px solid var(--line);
+      color: var(--muted);
+      font-size: 12px;
+    }
+    .cta{display:flex;flex-wrap:wrap;gap:10px;margin-top: 16px}
+    .grid3{display:grid;grid-template-columns: repeat(3,1fr);gap:12px;margin-top: 14px}
+    @media (max-width: 980px){ .grid3{grid-template-columns:1fr} }
+    .kpi{
+      background: rgba(255,255,255,.05);
+      border: 1px solid var(--line);
+      border-radius: 16px;
+      padding: 14px;
+    }
+    .kpi b{display:block;font-size: 13px}
+    .kpi span{display:block;color:var(--muted);font-size:12px;margin-top:6px}
+
+    section{margin-top: 18px}
+    .section-title{
+      display:flex; align-items:flex-end; justify-content:space-between; gap:12px;
+      margin-bottom: 10px;
+    }
+    h2{margin:0;font-size: 20px;letter-spacing:-.2px}
+    .muted{color:var(--muted);font-size: 13px}
+
+    .services{display:grid;grid-template-columns: repeat(3,1fr);gap:12px}
+    @media (max-width: 980px){ .services{grid-template-columns:1fr} }
+    .svc{
+      background: var(--card);
+      border: 1px solid var(--line);
+      border-radius: 16px;
+      padding: 16px;
+      min-height: 150px;
+    }
+    .svc b{display:block;margin-bottom: 6px}
+    .svc p{margin:0;color:var(--muted);font-size: 13px}
+
+    .grid2{display:grid;grid-template-columns: 1fr 1fr;gap:12px}
+    @media (max-width: 980px){ .grid2{grid-template-columns:1fr} }
+    .block{
+      background: var(--card2);
+      border: 1px solid var(--line);
+      border-radius: 16px;
+      padding: 16px;
+    }
+    .block p{margin:0;color:var(--muted);font-size: 13px}
+    .block b{color: var(--ink)}
+
+    .tiles{display:grid;grid-template-columns: repeat(4,1fr);gap:12px}
+    @media (max-width: 980px){ .tiles{grid-template-columns:1fr 1fr} }
+    @media (max-width: 520px){ .tiles{grid-template-columns:1fr} }
+    .tile{
+      border-radius: 16px;
+      overflow:hidden;
+      border: 1px solid var(--line);
+      background: rgba(255,255,255,.04);
+    }
+    .ph-img{
+      height: 110px;
+      background:
+        radial-gradient(320px 160px at 30% 20%, rgba(92,200,255,.35), transparent 60%),
+        radial-gradient(260px 140px at 70% 0%, rgba(139,255,204,.22), transparent 55%),
+        linear-gradient(135deg, rgba(255,255,255,.06), rgba(255,255,255,.02));
+      border-bottom: 1px solid var(--line);
+    }
+    .tile .body{padding: 12px}
+    .tile .body b{display:block;margin-bottom:6px}
+    .tile .body p{margin:0;color:var(--muted);font-size: 13px}
+
+    .quote{
+      display:grid;grid-template-columns: 1.2fr .8fr;gap:12px;
+    }
+    @media (max-width: 980px){ .quote{grid-template-columns:1fr} }
+    .portrait{
+      height: 100%;
+      min-height: 240px;
+      border-radius: 16px;
+      border: 1px solid var(--line);
+      background:
+        radial-gradient(320px 220px at 50% 35%, rgba(92,200,255,.28), transparent 62%),
+        linear-gradient(135deg, rgba(255,255,255,.06), rgba(255,255,255,.02));
+    }
+
+    .contact{
+      display:grid;grid-template-columns: 1fr 1fr;gap:12px;align-items:stretch;
+    }
+    @media (max-width: 980px){ .contact{grid-template-columns:1fr} }
+    .line{
+      padding: 12px 0;
+      border-top: 1px dashed rgba(255,255,255,.18);
+      color: var(--muted);
+      font-size: 13px;
+    }
+    .map{
+      width: 100%;
+      height: 340px;
+      border: 0;
+      border-radius: 16px;
+      border: 1px solid var(--line);
+      background: rgba(255,255,255,.03);
+    }
+
+    footer{
+      margin-top: 18px;
+      padding-top: 18px;
+      border-top: 1px solid var(--line);
+      color: var(--muted);
+      font-size: 12px;
+    }
+    .small{font-size: 12px;color: var(--muted)}
+  </style>
+</head>
+
+<body>
+  <div class="topbar">
+    <div class="nav">
+      <a class="brand" href="#top">
+        <div class="logo" aria-hidden="true"></div>
+        <div>
+          <strong>SEU_NOME_CLÍNICA</strong>
+          <span>Podologia Clínica e Cirúrgica • SEU_CIDADE</span>
+        </div>
+      </a>
+
+      <nav class="menu" aria-label="Menu">
+        <a href="#servicos">Serviços</a>
+        <a href="#patologias">Patologias</a>
+        <a href="#desporto">Podologia Desportiva</a>
+        <a href="#equipa">Equipa</a>
+        <a href="#instalacoes">Instalações</a>
+        <a href="#contacto">Contacto</a>
+        <a class="btn" href="https://wa.me/351SEU_TELEMOVEL?text=Olá%2C%20gostaria%20de%20marcar%20consulta." target="_blank" rel="noopener">Marcar (WhatsApp)</a>
+      </nav>
+
+      <a class="btn secondary hamburger" href="#menu" id="hamb">Menu</a>
+    </div>
+
+    <div class="drawer" id="drawer" aria-label="Menu móvel">
+      <div class="inner">
+        <a href="#servicos">Serviços</a>
+        <a href="#patologias">Patologias</a>
+        <a href="#desporto">Podologia Desportiva</a>
+        <a href="#equipa">Equipa</a>
+        <a href="#instalacoes">Instalações</a>
+        <a href="#contacto">Contacto</a>
+        <a class="primary" href="https://wa.me/351SEU_TELEMOVEL?text=Olá%2C%20gostaria%20de%20marcar%20consulta." target="_blank" rel="noopener">Marcar (WhatsApp)</a>
+      </div>
+    </div>
+  </div>
+
+  <main class="wrap" id="top">
+    <div class="hero">
+      <div class="card">
+        <h1>Cuidamos da saúde dos seus pés</h1>
+        <p class="sub">
+          Avaliação clínica e funcional, diagnóstico orientado por ecografia (quando indicado) e tratamento de patologia do pé com foco em segurança,
+          previsibilidade e recuperação.
+        </p>
+
+        <div class="cta">
+          <a class="btn" href="#contacto">Agendar consulta</a>
+          <a class="btn secondary" href="#servicos">Ver serviços</a>
+          <a class="btn secondary" href="#patologias">Ver patologias</a>
+        </div>
+
+        <div class="badges" aria-label="Diferenciadores">
+          <div class="badge">Avaliação clínica estruturada</div>
+          <div class="badge">Ecografia músculo-esquelética (quando indicado)</div>
+          <div class="badge">Tratamentos eco-guiados (quando indicado)</div>
+          <div class="badge">Abordagens minimamente invasivas (quando aplicável)</div>
+        </div>
+
+        <div class="grid3" aria-label="Pilares clínicos">
+          <div class="kpi"><b>Diagnóstico</b><span>Foco em causa, não só no sintoma.</span></div>
+          <div class="kpi"><b>Tratamento</b><span>Conservador sempre que possível; intervencionista quando necessário.</span></div>
+          <div class="kpi"><b>Seguimento</b><span>Plano, reavaliação e critérios objetivos de evolução.</span></div>
+        </div>
+      </div>
+
+      <div class="card">
+        <h2>Marcação direta</h2>
+        <p class="muted">Resposta rápida por WhatsApp/telefone. Indique o motivo e a disponibilidade.</p>
+
+        <div class="line"><b>Telefone</b><br>SEU_TELEFONE</div>
+        <div class="line"><b>WhatsApp</b><br>+351 SEU_TELEMOVEL</div>
+        <div class="line"><b>Localização</b><br>SEU_MORADA_CURTA • SEU_CIDADE</div>
+
+        <div class="cta" style="margin-top:12px">
+          <a class="btn" href="https://wa.me/351SEU_TELEMOVEL?text=Olá%2C%20gostaria%20de%20marcar%20consulta." target="_blank" rel="noopener">WhatsApp</a>
+          <a class="btn secondary" href="tel:SEU_TELEFONE_TEL">Ligar</a>
+        </div>
+
+        <p class="small" style="margin-top:12px">
+          Nota clínica: urgências médicas devem ser encaminhadas para o SNS/112.
+        </p>
+      </div>
+    </div>
+
+    <section id="servicos">
+      <div class="section-title">
+        <h2>Serviços</h2>
+        <div class="muted">Estrutura semelhante a “serviços” em grelha, com foco em clareza.</div>
+      </div>
+
+      <div class="services">
+        <div class="svc">
+          <b>Tratamento de Hallux Valgus (joanete)</b>
+          <p>Avaliação clínica e radiográfica (quando indicada). Definição de plano: conservador vs cirúrgico; opção minimamente invasiva quando apropriado ao caso.</p>
+        </div>
+        <div class="svc">
+          <b>Cirurgia do pé e antepé</b>
+          <p>Indicações definidas por critérios clínicos, imagem e impacto funcional. Objetivo: correção com estabilidade, controlo de dor e recuperação orientada.</p>
+        </div>
+        <div class="svc">
+          <b>Procedimentos eco-guiados</b>
+          <p>Quando indicado, ecografia para aumentar precisão do alvo terapêutico e reduzir agressão tecidual.</p>
+        </div>
+        <div class="svc">
+          <b>Ecografia em podologia</b>
+          <p>Diagnóstico e follow-up de tecidos moles: fáscia, tendões, bursas e neuromas (conforme contexto clínico).</p>
+        </div>
+        <div class="svc">
+          <b>Podologia clínica (quiropodologia)</b>
+          <p>Abordagem de hiperqueratoses, calosidades e cuidados preventivos, com educação do doente e redução de recidiva.</p>
+        </div>
+        <div class="svc">
+          <b>Biomecânica e suportes plantares</b>
+          <p>Avaliação funcional, marcha e carga. Indicação de palmilhas quando há benefício clínico mensurável, evitando “prescrição automática”.</p>
+        </div>
+      </div>
+
+      <div style="margin-top:12px" class="grid2">
+        <div class="block">
+          <b>Critério de qualidade</b>
+          <p>Diagnóstico estruturado, plano escrito e reavaliação com critérios de evolução (dor, função, tolerância à carga, sinais clínicos).</p>
+        </div>
+        <div class="block">
+          <b>Transparência clínica</b>
+          <p>Sem promessas irreais: cada intervenção tem indicações, limites e risco/benefício. O objetivo é reduzir incerteza, não vender “milagres”.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="patologias">
+      <div class="section-title">
+        <h2>Patologias que tratamos</h2>
+        <div class="muted">Blocos com imagem + texto curto, como no exemplo.</div>
+      </div>
+
+      <div class="tiles">
+        <article class="tile">
+          <div class="ph-img" aria-hidden="true"></div>
+          <div class="body">
+            <b>Hallux valgus (joanete)</b>
+            <p>Deformidade progressiva do 1.º raio. Avaliação do alinhamento, dor, calçado e impacto funcional para decidir estratégia.</p>
+          </div>
+        </article>
+
+        <article class="tile">
+          <div class="ph-img" aria-hidden="true"></div>
+          <div class="body">
+            <b>Onicocriptose (unha encravada)</b>
+            <p>Tratamento conforme gravidade e recidiva. Opções conservadoras e, quando necessário, abordagem definitiva com técnica adequada.</p>
+          </div>
+        </article>
+
+        <article class="tile">
+          <div class="ph-img" aria-hidden="true"></div>
+          <div class="body">
+            <b>Pé diabético</b>
+            <p>Estratificação de risco, prevenção de lesão, controlo de pressão plantar e vigilância de pele/unhas, com foco em segurança.</p>
+          </div>
+        </article>
+
+        <article class="tile">
+          <div class="ph-img" aria-hidden="true"></div>
+          <div class="body">
+            <b>Fasceíte / fasciose plantar</b>
+            <p>Dor no calcâneo com plano escalonado: carga, calçado, terapêutica local e reavaliação. Ecografia quando acrescenta decisão.</p>
+          </div>
+        </article>
+
+        <article class="tile">
+          <div class="ph-img" aria-hidden="true"></div>
+          <div class="body">
+            <b>Tendinopatia de Aquiles</b>
+            <p>Avaliação de dor, espessamento e função; plano orientado a carga e critérios de retorno a atividade.</p>
+          </div>
+        </article>
+
+        <article class="tile">
+          <div class="ph-img" aria-hidden="true"></div>
+          <div class="body">
+            <b>Neuroma de Morton</b>
+            <p>Dor no antepé com parestesias. Diagnóstico clínico e por imagem quando indicado; abordagem conservadora e intervencionista.</p>
+          </div>
+        </article>
+
+        <article class="tile">
+          <div class="ph-img" aria-hidden="true"></div>
+          <div class="body">
+            <b>Dedos em garra / martelo</b>
+            <p>Deformidade e conflito com calçado. Plano baseado em flexibilidade, dor, calosidade e impacto na marcha.</p>
+          </div>
+        </article>
+
+        <article class="tile">
+          <div class="ph-img" aria-hidden="true"></div>
+          <div class="body">
+            <b>Calosidades / hiperqueratoses</b>
+            <p>Tratamento + correção de causa mecânica. Reduz recidiva quando se trata carga, calçado e pontos de pressão.</p>
+          </div>
+        </article>
+      </div>
+
+      <div style="margin-top:12px" class="block">
+        <b>Não vê aqui o seu caso?</b>
+        <p>Descreva sintomas e histórico. A decisão clínica depende de exame e contexto; a prioridade é definir causa provável e plano racional.</p>
+      </div>
+    </section>
+
+    <section id="desporto">
+      <div class="section-title">
+        <h2>Podologia desportiva</h2>
+        <div class="muted">Foco em gesto desportivo, carga e retorno.</div>
+      </div>
+
+      <div class="grid2">
+        <div class="block">
+          <b>Corrida / ginásio</b>
+          <p>Gestão de carga, técnica, calçado e tolerância tecidual. Intervenções só se forem coerentes com o mecanismo de lesão.</p>
+        </div>
+        <div class="block">
+          <b>Futebol / desportos de mudança de direção</b>
+          <p>Risco aumentado em tornozelo/antepé. Avaliação funcional orientada ao gesto e prevenção de recidiva.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="equipa">
+      <div class="section-title">
+        <h2>Equipa</h2>
+        <div class="muted">Texto institucional direto, sem auto-elogio vazio.</div>
+      </div>
+
+      <div class="quote">
+        <div class="card">
+          <h2>SEU_NOME_PROFISSIONAL</h2>
+          <p class="sub">Podologista • SEU_TÍTULO/EXPERIÊNCIA (curto)</p>
+          <p class="muted">
+            A abordagem da clínica assenta em três pilares: (1) diagnóstico estruturado; (2) tratamento proporcional ao problema
+            (conservador quando funciona, cirúrgico quando necessário); (3) seguimento com critérios objetivos.
+          </p>
+          <div class="badges">
+            <div class="badge">Ecografia (quando indicada)</div>
+            <div class="badge">Tratamentos eco-guiados (quando indicados)</div>
+            <div class="badge">Minimamente invasivo (quando aplicável)</div>
+          </div>
+        </div>
+        <div class="portrait" aria-label="Imagem do profissional (substituir por foto real)"></div>
+      </div>
+    </section>
+
+    <section id="instalacoes">
+      <div class="section-title">
+        <h2>Instalações</h2>
+        <div class="muted">Se tiver várias localizações, duplicar blocos.</div>
+      </div>
+
+      <div class="grid2">
+        <div class="block">
+          <b>Consulta e avaliação</b>
+          <p>Espaço orientado a exame clínico e funcional, com documentação e plano de seguimento.</p>
+        </div>
+        <div class="block">
+          <b>Equipamento</b>
+          <p>Ecografia e tecnologia terapêutica quando acrescentam decisão/resultado; não como “gadget” de marketing.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="contacto">
+      <div class="section-title">
+        <h2>Contacto</h2>
+        <div class="muted">Inclua morada completa, horário e links úteis.</div>
+      </div>
+
+      <div class="contact">
+        <div class="card">
+          <h2>Marcação e informações</h2>
+
+          <div class="line"><b>Morada</b><br>SEU_ENDEREÇO_COMPLETO</div>
+          <div class="line"><b>Telefone</b><br><a href="tel:SEU_TELEFONE_TEL">SEU_TELEFONE</a></div>
+          <div class="line"><b>WhatsApp</b><br><a href="https://wa.me/351SEU_TELEMOVEL" target="_blank" rel="noopener">+351 SEU_TELEMOVEL</a></div>
+          <div class="line"><b>Horário</b><br>SEG–SEX: SEU_HORÁRIO • SÁB: SEU_HORÁRIO</div>
+
+          <div class="cta" style="margin-top:12px">
+            <a class="btn" href="https://wa.me/351SEU_TELEMOVEL?text=Olá%2C%20gostaria%20de%20marcar%20consulta." target="_blank" rel="noopener">WhatsApp</a>
+            <a class="btn secondary" href="mailto:SEU_EMAIL">Email</a>
+            <a class="btn secondary" href="https://www.google.com/maps?q=SEU_ENDERECO_URL" target="_blank" rel="noopener">Abrir no Maps</a>
+          </div>
+
+          <p class="small" style="margin-top:12px">
+            Privacidade: não envie dados clínicos sensíveis por email/WhatsApp; use apenas para agendamento e logística.
+          </p>
+        </div>
+
+        <!-- Google Maps embed: substitua pelo seu "Embed a map" -->
+        <iframe class="map"
+          loading="lazy"
+          referrerpolicy="no-referrer-when-downgrade"
+          src="https://www.google.com/maps/embed?pb=SEU_IFRAME_MAPS">
+        </iframe>
+      </div>
+
+      <footer>
+        <div>© <span id="y"></span> SEU_NOME_CLÍNICA — SEU_CIDADE</div>
+        <div class="small">NIF: SEU_NIF (opcional) • Política de Privacidade (criar link quando tiver página/ficheiro)</div>
+      </footer>
+    </section>
+  </main>
+
+  <script>
+    // Ano no rodapé
+    document.getElementById("y").textContent = new Date().getFullYear();
+
+    // Menu móvel
+    const hamb = document.getElementById("hamb");
+    const drawer = document.getElementById("drawer");
+    hamb?.addEventListener("click", (e) => {
+      e.preventDefault();
+      drawer.classList.toggle("open");
+    });
+
+    // Scroll suave + fechar drawer ao clicar
+    document.querySelectorAll('a[href^="#"]').forEach(a=>{
+      a.addEventListener("click", (e)=>{
+        const id = a.getAttribute("href");
+        if(!id || id === "#menu") return;
+        const el = document.querySelector(id);
+        if(el){
+          e.preventDefault();
+          el.scrollIntoView({behavior:"smooth", block:"start"});
+          drawer.classList.remove("open");
+        }
+      });
+    });
+  </script>
+</body>
+</html>
